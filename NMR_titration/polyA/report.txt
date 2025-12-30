@@ -1,0 +1,21 @@
+[[Fit Statistics]]
+    # fitting method   = leastsq
+    # function evals   = 51
+    # data points      = 18
+    # variables        = 4
+    chi-square         = 1.1698e+13
+    reduced chi-square = 8.3559e+11
+    Akaike info crit   = 497.601587
+    Bayesian info crit = 501.163074
+[[Variables]]
+    K:              1089349.28 +/- 1399606.16 (128.48%) (init = 100000)
+    I0_M221_bound:  15997085.5 +/- 998577.026 (6.24%) (init = 3e+11)
+    I0_M352_bound:  11084671.4 +/- 819784.087 (7.40%) (init = 3e+11)
+    I0_M370_bound:  9051351.49 +/- 756300.916 (8.36%) (init = 3e+11)
+[[Correlations]] (unreported correlations are < 0.100)
+    C(K, I0_M221_bound)             = -0.7919
+    C(K, I0_M352_bound)             = -0.6684
+    C(K, I0_M370_bound)             = -0.5916
+    C(I0_M221_bound, I0_M352_bound) = +0.5293
+    C(I0_M221_bound, I0_M370_bound) = +0.4685
+    C(I0_M352_bound, I0_M370_bound) = +0.3955
