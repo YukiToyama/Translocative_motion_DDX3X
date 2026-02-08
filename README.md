@@ -1,1 +1,1 @@
-# Translocative_motion_DDX3X
+# Sliding_motion_DDX3X
